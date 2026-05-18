@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #E11414;
+  --color-card-paper: #F4F2EF;
+  --color-ink: #0E0E0E;
+  --color-accent-red: #E5251E;
+  --color-brand-neutral: #8A8784;
+  --color-paper-pure: #FFFFFF;
+
+  --font-display: "Archivo", sans-serif;
+  --font-ui: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-red);
+    color: var(--color-ink);
+    font-family: var(--font-ui);
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .micro-caps {
+    @apply uppercase tracking-[0.14em] text-[10px] sm:text-xs font-medium;
+  }
+  .display-name {
+    @apply font-display font-extrabold tracking-[-0.04em] lowercase leading-[0.9];
+    font-size: clamp(4rem, 10vw, 9rem);
+  }
+}
